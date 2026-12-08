@@ -1,0 +1,33 @@
+
+VertexLitGeneric
+{
+	"$basetexture" "models/rinyata/meredith/DevilStoneDismantle_Hair"
+    $alphatest 1
+    $allowalphatocoverage 1
+	$halflambert 			1
+	$phong					1
+	$halflambert 			1
+	$phong					1
+	$phongexponent			15
+	$phongboost				1
+	$phongfresnelranges		"[0.05 0.5 1]"
+
+	$bumpmapalphaphongmask	1
+	
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

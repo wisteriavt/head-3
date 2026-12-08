@@ -1,0 +1,42 @@
+VertexLitGeneric
+{
+	"$basetexture" "models/rinyata/meredith/hair2"
+	$halflambert 			1
+	$phong					1
+	$halflambert 			1
+	$phong					1
+	$phongexponent			15
+	$phongboost				1
+	$phongfresnelranges		"[0.05 0.5 1]"
+
+	$bumpmapalphaphongmask	1
+	
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
